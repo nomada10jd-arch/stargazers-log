@@ -1,0 +1,17 @@
+[
+  {
+    "name": "freeCodeCamp",
+    "description": "Open-source curriculum and community for learning to code.",
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp"
+  },
+  {
+    "name": "The Odin Project",
+    "description": "A free, open-source curriculum for learning web development.",
+    "url": "https://github.com/TheOdinProject/curriculum"
+  },
+  {
+    "name": "Astro",
+    "description": "The web framework for content-driven websites.",
+    "url": "https://github.com/withastro/astro"
+  }
+]
